@@ -1,0 +1,175 @@
+
+<!DOCTYPEhtml>
+<html>
+<head>
+<title>BOOK</title>
+</head>
+<style>
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      color: white;
+      background-color:teal;
+      min-height: 100vh;
+    }
+
+    .main-nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      margin-left: 16px;
+    }
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      margin-left: 16px;
+    }
+
+    .main-nav a:hover {
+      text-decoration: underline;
+    }
+
+    .content {
+      padding: 80px 20px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 16px;
+    }
+	button {
+      background-color:rgb(0,0,0,0.25);
+      color: white;
+      padding: 14px 30px;
+      border: none;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      text-transform: uppercase;
+    }
+	
+
+    p {
+      line-height: 1.6;
+      color: white;
+      text-align: center;
+    }
+
+    footer {
+      background-color: #333333;
+      color: white;
+      width: 100%;
+      text-align: center;
+      padding: 16px;
+      bottom: 0;
+      left: 0;
+	  position:absolute;
+	  font-weight:bold;
+    }
+
+</style>
+<center>
+<body>
+<nav class="main-nav" style="padding: 14px 16px;">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+	<fieldset>
+<legend>BOOK An appointment</legend>
+<form>
+
+<label>Full name:</label>
+<input type="text" name="name"required" placeholder="Full Name"><br><br>
+<label>Email:</label>
+<input type="email" name="email" required" placeholder="Email"><br><br>
+
+
+<label>Phone Number:</label>
+<input type="tel" name="phone" required placeholder="Phone number"><br><br>
+
+
+
+<label>Doctors:</label>
+<select id="rental" name="rental" placeholder="select">
+
+<option>Stones</label>
+<option>Carter</label>
+<option>khumalo</label>
+<option>Hayes</label>
+</select>
+<br><br>
+
+
+<label>Date:</label>
+<input type="date" name="date"><br>
+<br>
+
+<label>Time:</label>
+<input type="time">
+
+
+
+</form> 
+</fieldset>
+<br>
+
+
+<div>
+<!--BUTTON-->
+<a href="verify.html">
+<button type="submit">book</button>
+</a>
+<script>
+function getLocation() {
+  if (navigator.geolocation) {
+    navigator.geolocation.getCurrentPosition(success, error);
+  } else { 
+    alert("Geolocation is not supported by this browser.");
+  }
+}
+
+function success(position) {
+  alert("Latitude: " + position.coords.latitude + 
+  "\nLongitude: " + position.coords.longitude);
+}
+
+function error() {
+  alert("Sorry, no position available.");
+}
+
+window.onload = getLocation;
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+</div>
+<br>
+<center>
+
+
+
+<footer>
+
+COPYRIGHT 2026.Gumaniproperties.ALL RIGHTS Reserved
+</footer>
+</center>
+</html>
+</body>
+	
+	
+	

@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serenity Health</title>
+  <style>
+    html, body {
+      height: 100%;
+      overflow: hidden;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      color: white;
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("background.jpg") center/cover no-repeat;
+      min-height: 100vh;
+    }
+
+    .page-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 10px;
+      gap: 20px;
+      background-color:darkteal;
+      position: sticky;
+      top: 0;
+	  height:40px;
+      z-index: 10;
+    }
+
+    .main-nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      margin-left: 20px;
+    }
+
+    .main-nav a:hover {
+      text-decoration: underline;
+    }
+
+    .logo {
+      width:250px;
+      height:200px;
+      display: block;
+    }
+
+    .main-nav a:hover {
+      text-decoration: underline;
+    }
+
+    .button-primary {
+      background-color: teal;
+      color: white;
+      padding: 14px 30px;
+      border: none;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      text-transform: uppercase;
+    }
+
+    footer {
+      background-color: #333333;
+      color: white;
+      padding: 16px;
+      width: 100%;
+      text-align: center;
+      position: fixed;
+      left: 0;
+      bottom: 0;
+	  font-weight:bold;
+    }
+
+    p {
+      max-width: 740px;
+      margin: 16px auto;
+      line-height: 1.5;
+      text-align: left;
+      color: white;
+    }
+
+    .tagline {
+      font-size: 2.2rem;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 0;
+	  
+	  
+    }
+  </style>
+</head>
+
+<body>
+  <header class="page-header">
+    <img src="logo.PNG" alt="Serenity Health Logo" class="logo">
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main style="padding-top: 30px;">
+    <p class="tagline">Welcome to Serenity Health</p>
+    <p class="intro">
+      At Serenity Health, we believe wellness is more than the absence of illness.
+      It is a lifestyle,<br>of balance, vitality and peace. Our mission is to empower
+      individuals and families with,<br>compassionate care, holistic solutions, and
+      support at every stage of life.
+    </p>
+    <center>
+      <a href="services.html"><button class="button-primary">Explore Our Services</button></a>
+    </center>
+  </main>
+
+  <footer>
+    COPYRIGHT 2026. Serenity Health. ALL RIGHTS RESERVED.
+  </footer>
+</body>
+</html>
